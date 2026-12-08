@@ -127,7 +127,7 @@ app.layout = html.Div(style={"fontFamily": "sans-serif", "maxWidth": "1200px", "
     html.H1("Présidentielles françaises : 2002-2022 et tendance 2027"),
     html.P([html.B("Équipe : "), ", ".join(EQUIPE), html.Br(), html.B("Dataset : "), DATASET]),
     html.P("Résultats du 1er tour par département (data.gouv.fr). 2027 : tendance construite à partir des "
-           "écarts au national de 2022 et d'une moyenne pondérée des sondages (les récents comptent plus). C'est une tendance, pas une prévision (2027* sur le curseur)."),
+           "écarts au national de 2022 et du niveau national prévu par ARIMA(0,1,1) sur la série hebdomadaire des sondages. C'est une tendance, pas une prévision (2027* sur le curseur)."),
     dcc.Tabs([
         dcc.Tab(label="Carte et évolution", children=[
             html.Div(style={"display": "flex", "gap": "20px", "margin": "15px 0"}, children=[
@@ -289,7 +289,7 @@ def maj_nationale(famille):
     df = EVOLUTION.reset_index().melt(id_vars="annee", var_name="famille", value_name="part")
     df["famille"] = df["famille"].map(FAMILLES)
     fig = px.line(df, x="annee", y="part", color="famille", markers=True,
-                  title="France : part des exprimés au 1er tour (2027 : moyenne des sondages)")
+                  title="France : part des exprimés au 1er tour (2027 : prévision ARIMA des sondages)")
     fig.update_traces(opacity=0.35)
     fig.update_traces(opacity=1, line_width=4, selector={"name": FAMILLES[famille]})
     fig.add_vline(x=2024.5, line_dash="dot")
