@@ -223,7 +223,8 @@ app.layout = html.Div(style={"fontFamily": "sans-serif", "maxWidth": "1200px", "
         ]),
         dcc.Tab(label="Bonus: 2027 second round (outside the project)", children=[
             html.P("Personal curiosity, outside the project (another source: the second-round polls). Le Pen's score by department in each run-off: weighted mean of the polls of that run-off, "
-                   "plus each department's gap to the national level in the 2022 second round. Caution: in 2017 and 2022, "
+                   "plus each department's gap to the national level in the 2022 second round. Only the current run-offs are shown "
+                   "(polled at least 10 times in the last 6 months). Caution: in 2017 and 2022, "
                    "the polls overestimated Le Pen by 2 to 4 points in the second round.", style={"margin": "15px 0"}),
             html.Div(style={"width": "300px", "marginBottom": "10px"}, children=[
                 html.Label("Le Pen's opponent"),

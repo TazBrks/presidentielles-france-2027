@@ -147,7 +147,8 @@ families (Mélenchon underestimated by 7 to 13 points, the right overestimated b
 2 or 3 points. The far right is the most stable family in the polls.
 
 **Bonus, outside the project: the second round.** In the appendix of the notebook (personal curiosity, another source: the
-second-round polls), Le Pen's score in each run-off plus each department's gap in the 2022 second round.
+second-round polls), Le Pen's score in each current run-off (polled at least 10 times in the last 6 months)
+plus each department's gap in the 2022 second round.
 
 This is a trend, not a forecast: the main uncertainty remains the national level of the polls.
 
